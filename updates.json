@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "revision": 3,
+  "channel": "umashelf-public",
+  "app": {
+    "file": "UmaShelf-2.3.apk",
+    "bytes": 44840783,
+    "sha256": "02b51d9cc3d5b85965f02e4adf1c6d70a1eda17ea934c2561cddc5fdde67f520",
+    "tag": "v2.3.0",
+    "versionCode": 5,
+    "versionName": "2.3"
+  },
+  "library": {
+    "file": "library-v3.zip",
+    "bytes": 44368453,
+    "sha256": "d4d81c8e4136ae3624318e267ce33950e966592828c66073cef713d2ac6f0ad1",
+    "tag": "v2.3.0",
+    "version": 3,
+    "count": 812,
+    "minApp": 5
+  },
+  "notes": "怪文书大书库 2.3：内置 812 篇正式作品，指南移至侧栏。支持多线路检查更新、下载失败自动换源和本地 ZIP 导入。",
+  "data": "eyJzY2hlbWEiOjIsInJldmlzaW9uIjozLCJjaGFubmVsIjoidW1hc2hlbGYtcHVibGljIiwiYXBwIjp7ImZpbGUiOiJVbWFTaGVsZi0yLjMuYXBrIiwiYnl0ZXMiOjQ0ODQwNzgzLCJzaGEyNTYiOiIwMmI1MWQ5Y2MzZDViODU5NjVmMDJlNGFkZjFjNmQ3MGExZWRhMTdlYTkzNGMyNTYxY2RkYzVmZGRlNjdmNTIwIiwidGFnIjoidjIuMy4wIiwidmVyc2lvbkNvZGUiOjUsInZlcnNpb25OYW1lIjoiMi4zIn0sImxpYnJhcnkiOnsiZmlsZSI6ImxpYnJhcnktdjMuemlwIiwiYnl0ZXMiOjQ0MzY4NDUzLCJzaGEyNTYiOiJkNGQ4MWM4ZTQxMzZhZTM2MjQzMThlMjY3Y2UzMzk1MGU5NjY1OTI4MjhjNjYwNzNjZWY3MTNkMmFjNmYwYWQxIiwidGFnIjoidjIuMy4wIiwidmVyc2lvbiI6MywiY291bnQiOjgxMiwibWluQXBwIjo1fSwibm90ZXMiOiLmgKrmlofkuablpKfkuablupMgMi4z77ya5YaF572uIDgxMiDnr4fmraPlvI/kvZzlk4HvvIzmjIfljZfnp7voh7PkvqfmoI/jgILmlK/mjIHlpJrnur/ot6/mo4Dmn6Xmm7TmlrDjgIHkuIvovb3lpLHotKXoh6rliqjmjaLmupDlkozmnKzlnLAgWklQIOWvvOWFpeOAgiJ9",
+  "signature": "QRbLmHatQPdOIoDfIkE/P/x1oUxzXNFQZtFiyaeKVEVr1wTwH6GSVeAwpn8cQweV9MX9mPHDbjsHPqXJkCuFMMFUEXe7JkhXk8B7hFAouSalmBpeiT2xpf5y7XMb7SZRCIUWGUbwYrKymQaTMcZni99MaKgSLYJalPdmCJ+RHSBSR/ev2uCFD4gLBcQ2gFYkki6jBWbZxfdaYgl52h75Q6BWxmCf85K0l0NLI9+TUTlrbdh2Hj7STC+7zcDJRNrty2tXLwC+VpBTrhH9ByxfelB8qQAQ+ebF7civRbuE+LLtA+vTHwEH7IrBnYyUwhfgNlLty729ZYjCZ4BvS82UabDLgRX+lGPjIMCUvdcO9ncMQSSiRAIPcm1hz2pKBq3jlFY/2oBMJIdnUl9kLks5eyrOgFYP64oXS1UszxYCOFiX9CxG5kHRRjBUuzpgvYsL0ijGosUQj5R1xFnvQ4fllMfLkliybF7zRkRwNXGzbxlgp86UYGLnkEGePMlztKc/"
+}

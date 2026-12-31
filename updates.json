@@ -1,25 +1,25 @@
 {
   "schema": 2,
-  "revision": 4,
+  "revision": 5,
   "channel": "umashelf-public",
   "app": {
-    "file": "UmaShelf-2.3.apk",
-    "bytes": 44840783,
-    "sha256": "02b51d9cc3d5b85965f02e4adf1c6d70a1eda17ea934c2561cddc5fdde67f520",
-    "tag": "v2.3.0",
-    "versionCode": 5,
-    "versionName": "2.3"
+    "file": "UmaShelf-2.4.apk",
+    "bytes": 44537659,
+    "sha256": "49f005d96845533cf93e637ea9579d50badef6623e1532bc95d176a3cbc1781c",
+    "tag": "v2.4.0",
+    "versionCode": 6,
+    "versionName": "2.4"
   },
   "library": {
     "file": "library-v4.zip",
     "bytes": 44087361,
     "sha256": "414692b29c3afcd05fb38edb53249a2a379806d36e28f1506ad92dc4f3aaf4a1",
-    "tag": "v2.3.0-db4",
+    "tag": "v2.4.0",
     "version": 4,
     "count": 812,
     "minApp": 5
   },
-  "notes": "文库 v4：对接两份原帖和 Word，补齐作者及外链讨论。修复荣进闪耀的折叠章节和最终章（第25章原站关闭，暂缺），另整理34篇的章节、分卷、番外和对照版。",
-  "data": "eyJzY2hlbWEiOjIsInJldmlzaW9uIjo0LCJjaGFubmVsIjoidW1hc2hlbGYtcHVibGljIiwiYXBwIjp7ImZpbGUiOiJVbWFTaGVsZi0yLjMuYXBrIiwiYnl0ZXMiOjQ0ODQwNzgzLCJzaGEyNTYiOiIwMmI1MWQ5Y2MzZDViODU5NjVmMDJlNGFkZjFjNmQ3MGExZWRhMTdlYTkzNGMyNTYxY2RkYzVmZGRlNjdmNTIwIiwidGFnIjoidjIuMy4wIiwidmVyc2lvbkNvZGUiOjUsInZlcnNpb25OYW1lIjoiMi4zIn0sImxpYnJhcnkiOnsiZmlsZSI6ImxpYnJhcnktdjQuemlwIiwiYnl0ZXMiOjQ0MDg3MzYxLCJzaGEyNTYiOiI0MTQ2OTJiMjljM2FmY2QwNWZiMzhlZGI1MzI0OWEyYTM3OTgwNmQzNmUyOGYxNTA2YWQ5MmRjNGYzYWFmNGExIiwidGFnIjoidjIuMy4wLWRiNCIsInZlcnNpb24iOjQsImNvdW50Ijo4MTIsIm1pbkFwcCI6NX0sIm5vdGVzIjoi5paH5bqTIHY077ya5a+55o6l5Lik5Lu95Y6f5biW5ZKMIFdvcmTvvIzooaXpvZDkvZzogIXlj4rlpJbpk77orqjorrrjgILkv67lpI3ojaPov5vpl6rogIDnmoTmipjlj6Dnq6DoioLlkozmnIDnu4jnq6DvvIjnrKwyNeeroOWOn+ermeWFs+mXre+8jOaague8uu+8ie+8jOWPpuaVtOeQhjM056+H55qE56ug6IqC44CB5YiG5Y2344CB55Wq5aSW5ZKM5a+554Wn54mI44CCIn0=",
-  "signature": "Dw1gnGhiWAra2q0+kJKp6z7XVpdIqeVExuLS+seSX7waxE0bfgr3h7fwP5Ex5m7F7kG5h24HtJdN61HDUC4vs7FdDOtsDvSxzxARDCOxtd4GcN4O4T9QnW8gc1rltkltDVveSEXY7NTO1i/joeN9GYNSjqKrpoxNDk8nZlzK8b2AHJkmR0d/Ph4RfjMALfOg1mJPSNuPxPAMh+NJ5NIcedFZWnQsMPmvx9kTFw2I4vf4sz6QLuSMumjVocffdIaPucWlffXHDZP2s4E1APPOZxkw0XEkRqKWkdDvzgMaSQOQn/iV2fAq9Ne0/aErwOcmCN3V5MYxjHtuIpzSn4vf5E0Bk7tTTc5qTFj4FEyTZ2asw13rw8c+su73g4nAE/yzZs9xOfmEmoyKcPOcMrmfMZ66bABa9YQ1JocFFIoppJp7PkJLQw0HS9omwZwMVLGkJafN35ilTkitP58MRUailr6dCFs4Ukqyx6yqq0QHu62bLsmZd87cmXSILkVmRa/X"
+  "notes": "怪文书大书库 2.4：软件和书库下载支持镜像测速、自动换线、断点续传。内置标准书库 v4，共 812 篇。旧版若下载失败，请从发行页获取 2.4 APK 覆盖安装，不要卸载。",
+  "data": "eyJzY2hlbWEiOjIsInJldmlzaW9uIjo1LCJjaGFubmVsIjoidW1hc2hlbGYtcHVibGljIiwiYXBwIjp7ImZpbGUiOiJVbWFTaGVsZi0yLjQuYXBrIiwiYnl0ZXMiOjQ0NTM3NjU5LCJzaGEyNTYiOiI0OWYwMDVkOTY4NDU1MzNjZjkzZTYzN2VhOTU3OWQ1MGJhZGVmNjYyM2UxNTMyYmM5NWQxNzZhM2NiYzE3ODFjIiwidGFnIjoidjIuNC4wIiwidmVyc2lvbkNvZGUiOjYsInZlcnNpb25OYW1lIjoiMi40In0sImxpYnJhcnkiOnsiZmlsZSI6ImxpYnJhcnktdjQuemlwIiwiYnl0ZXMiOjQ0MDg3MzYxLCJzaGEyNTYiOiI0MTQ2OTJiMjljM2FmY2QwNWZiMzhlZGI1MzI0OWEyYTM3OTgwNmQzNmUyOGYxNTA2YWQ5MmRjNGYzYWFmNGExIiwidGFnIjoidjIuNC4wIiwidmVyc2lvbiI6NCwiY291bnQiOjgxMiwibWluQXBwIjo1fSwibm90ZXMiOiLmgKrmlofkuablpKfkuablupMgMi4077ya6L2v5Lu25ZKM5Lmm5bqT5LiL6L295pSv5oyB6ZWc5YOP5rWL6YCf44CB6Ieq5Yqo5o2i57q/44CB5pat54K557ut5Lyg44CC5YaF572u5qCH5YeG5Lmm5bqTIHY077yM5YWxIDgxMiDnr4fjgILml6fniYjoi6XkuIvovb3lpLHotKXvvIzor7fku47lj5HooYzpobXojrflj5YgMi40IEFQSyDopobnm5blronoo4XvvIzkuI3opoHljbjovb3jgIIifQ==",
+  "signature": "lZEz0JY8VkGGb9AsBFIEWm3EGomjzulmp2B8heFy5HuIFRuOKzsygzAaHlqaNyRiDRza7JGsZEKt+UnDZJV+b4FWNWADQKvt7xgnKzWIm543PTfXOiZeCBiyv5sqZpFyh7bqFRogl1FVzud9UqaD7TsVA9ULpU+D03vAGGt5qYaR33AfQbOrUCKw8BtDXqQfUrL+IF6T26GSpvo2Pz2lzUDb0VtSZ2i4gnwxRcLfxGECtBpy+Cx2LX76vDykNR0k6gm7II/pyidIiFykK0gI0+HlPGAjLP9jHRpmqTa0aM7V8nD154GnzpF0u/Z/6h9YEGTBJKDcaaZ9SxP0Nkzxl+MlXF7pqRKYusM4wb0SybHqnQ6LwShPVKJCemHfNuUKshCAUQ9i/+vy11wBYHl9TRtr2b/2jc0Vghur9gOmx+JV5j6uDwxyXjo/1kY16z04hMUbIEN8Qj57R5qu+TfAg4jybbyvuTt57EbFKYcYstiO4txYe5X7GxAAS/O8Vavx"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "revision": 3,
+  "revision": 4,
   "channel": "umashelf-public",
   "app": {
     "file": "UmaShelf-2.3.apk",
@@ -11,15 +11,15 @@
     "versionName": "2.3"
   },
   "library": {
-    "file": "library-v3.zip",
-    "bytes": 44368453,
-    "sha256": "d4d81c8e4136ae3624318e267ce33950e966592828c66073cef713d2ac6f0ad1",
-    "tag": "v2.3.0",
-    "version": 3,
+    "file": "library-v4.zip",
+    "bytes": 44087361,
+    "sha256": "414692b29c3afcd05fb38edb53249a2a379806d36e28f1506ad92dc4f3aaf4a1",
+    "tag": "v2.3.0-db4",
+    "version": 4,
     "count": 812,
     "minApp": 5
   },
-  "notes": "怪文书大书库 2.3：内置 812 篇正式作品，指南移至侧栏。支持多线路检查更新、下载失败自动换源和本地 ZIP 导入。",
-  "data": "eyJzY2hlbWEiOjIsInJldmlzaW9uIjozLCJjaGFubmVsIjoidW1hc2hlbGYtcHVibGljIiwiYXBwIjp7ImZpbGUiOiJVbWFTaGVsZi0yLjMuYXBrIiwiYnl0ZXMiOjQ0ODQwNzgzLCJzaGEyNTYiOiIwMmI1MWQ5Y2MzZDViODU5NjVmMDJlNGFkZjFjNmQ3MGExZWRhMTdlYTkzNGMyNTYxY2RkYzVmZGRlNjdmNTIwIiwidGFnIjoidjIuMy4wIiwidmVyc2lvbkNvZGUiOjUsInZlcnNpb25OYW1lIjoiMi4zIn0sImxpYnJhcnkiOnsiZmlsZSI6ImxpYnJhcnktdjMuemlwIiwiYnl0ZXMiOjQ0MzY4NDUzLCJzaGEyNTYiOiJkNGQ4MWM4ZTQxMzZhZTM2MjQzMThlMjY3Y2UzMzk1MGU5NjY1OTI4MjhjNjYwNzNjZWY3MTNkMmFjNmYwYWQxIiwidGFnIjoidjIuMy4wIiwidmVyc2lvbiI6MywiY291bnQiOjgxMiwibWluQXBwIjo1fSwibm90ZXMiOiLmgKrmlofkuablpKfkuablupMgMi4z77ya5YaF572uIDgxMiDnr4fmraPlvI/kvZzlk4HvvIzmjIfljZfnp7voh7PkvqfmoI/jgILmlK/mjIHlpJrnur/ot6/mo4Dmn6Xmm7TmlrDjgIHkuIvovb3lpLHotKXoh6rliqjmjaLmupDlkozmnKzlnLAgWklQIOWvvOWFpeOAgiJ9",
-  "signature": "QRbLmHatQPdOIoDfIkE/P/x1oUxzXNFQZtFiyaeKVEVr1wTwH6GSVeAwpn8cQweV9MX9mPHDbjsHPqXJkCuFMMFUEXe7JkhXk8B7hFAouSalmBpeiT2xpf5y7XMb7SZRCIUWGUbwYrKymQaTMcZni99MaKgSLYJalPdmCJ+RHSBSR/ev2uCFD4gLBcQ2gFYkki6jBWbZxfdaYgl52h75Q6BWxmCf85K0l0NLI9+TUTlrbdh2Hj7STC+7zcDJRNrty2tXLwC+VpBTrhH9ByxfelB8qQAQ+ebF7civRbuE+LLtA+vTHwEH7IrBnYyUwhfgNlLty729ZYjCZ4BvS82UabDLgRX+lGPjIMCUvdcO9ncMQSSiRAIPcm1hz2pKBq3jlFY/2oBMJIdnUl9kLks5eyrOgFYP64oXS1UszxYCOFiX9CxG5kHRRjBUuzpgvYsL0ijGosUQj5R1xFnvQ4fllMfLkliybF7zRkRwNXGzbxlgp86UYGLnkEGePMlztKc/"
+  "notes": "文库 v4：对接两份原帖和 Word，补齐作者及外链讨论。修复荣进闪耀的折叠章节和最终章（第25章原站关闭，暂缺），另整理34篇的章节、分卷、番外和对照版。",
+  "data": "eyJzY2hlbWEiOjIsInJldmlzaW9uIjo0LCJjaGFubmVsIjoidW1hc2hlbGYtcHVibGljIiwiYXBwIjp7ImZpbGUiOiJVbWFTaGVsZi0yLjMuYXBrIiwiYnl0ZXMiOjQ0ODQwNzgzLCJzaGEyNTYiOiIwMmI1MWQ5Y2MzZDViODU5NjVmMDJlNGFkZjFjNmQ3MGExZWRhMTdlYTkzNGMyNTYxY2RkYzVmZGRlNjdmNTIwIiwidGFnIjoidjIuMy4wIiwidmVyc2lvbkNvZGUiOjUsInZlcnNpb25OYW1lIjoiMi4zIn0sImxpYnJhcnkiOnsiZmlsZSI6ImxpYnJhcnktdjQuemlwIiwiYnl0ZXMiOjQ0MDg3MzYxLCJzaGEyNTYiOiI0MTQ2OTJiMjljM2FmY2QwNWZiMzhlZGI1MzI0OWEyYTM3OTgwNmQzNmUyOGYxNTA2YWQ5MmRjNGYzYWFmNGExIiwidGFnIjoidjIuMy4wLWRiNCIsInZlcnNpb24iOjQsImNvdW50Ijo4MTIsIm1pbkFwcCI6NX0sIm5vdGVzIjoi5paH5bqTIHY077ya5a+55o6l5Lik5Lu95Y6f5biW5ZKMIFdvcmTvvIzooaXpvZDkvZzogIXlj4rlpJbpk77orqjorrrjgILkv67lpI3ojaPov5vpl6rogIDnmoTmipjlj6Dnq6DoioLlkozmnIDnu4jnq6DvvIjnrKwyNeeroOWOn+ermeWFs+mXre+8jOaague8uu+8ie+8jOWPpuaVtOeQhjM056+H55qE56ug6IqC44CB5YiG5Y2344CB55Wq5aSW5ZKM5a+554Wn54mI44CCIn0=",
+  "signature": "Dw1gnGhiWAra2q0+kJKp6z7XVpdIqeVExuLS+seSX7waxE0bfgr3h7fwP5Ex5m7F7kG5h24HtJdN61HDUC4vs7FdDOtsDvSxzxARDCOxtd4GcN4O4T9QnW8gc1rltkltDVveSEXY7NTO1i/joeN9GYNSjqKrpoxNDk8nZlzK8b2AHJkmR0d/Ph4RfjMALfOg1mJPSNuPxPAMh+NJ5NIcedFZWnQsMPmvx9kTFw2I4vf4sz6QLuSMumjVocffdIaPucWlffXHDZP2s4E1APPOZxkw0XEkRqKWkdDvzgMaSQOQn/iV2fAq9Ne0/aErwOcmCN3V5MYxjHtuIpzSn4vf5E0Bk7tTTc5qTFj4FEyTZ2asw13rw8c+su73g4nAE/yzZs9xOfmEmoyKcPOcMrmfMZ66bABa9YQ1JocFFIoppJp7PkJLQw0HS9omwZwMVLGkJafN35ilTkitP58MRUailr6dCFs4Ukqyx6yqq0QHu62bLsmZd87cmXSILkVmRa/X"
 }

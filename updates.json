@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "revision": 5,
+  "revision": 6,
   "channel": "umashelf-public",
   "app": {
     "file": "UmaShelf-2.4.apk",
@@ -11,15 +11,16 @@
     "versionName": "2.4"
   },
   "library": {
-    "file": "library-v4.zip",
-    "bytes": 44087361,
-    "sha256": "414692b29c3afcd05fb38edb53249a2a379806d36e28f1506ad92dc4f3aaf4a1",
-    "tag": "v2.4.0",
-    "version": 4,
-    "count": 812,
-    "minApp": 5
+    "file": "library-v4.1.zip",
+    "bytes": 44369896,
+    "sha256": "41341d0c21dc2c6563ac239c29f56d72c39053f311438a8cded05ff76481f790",
+    "tag": "v4.1",
+    "version": 5,
+    "count": 813,
+    "minApp": 5,
+    "versionName": "4.1"
   },
-  "notes": "怪文书大书库 2.4：软件和书库下载支持镜像测速、自动换线、断点续传。内置标准书库 v4，共 812 篇。旧版若下载失败，请从发行页获取 2.4 APK 覆盖安装，不要卸载。",
-  "data": "eyJzY2hlbWEiOjIsInJldmlzaW9uIjo1LCJjaGFubmVsIjoidW1hc2hlbGYtcHVibGljIiwiYXBwIjp7ImZpbGUiOiJVbWFTaGVsZi0yLjQuYXBrIiwiYnl0ZXMiOjQ0NTM3NjU5LCJzaGEyNTYiOiI0OWYwMDVkOTY4NDU1MzNjZjkzZTYzN2VhOTU3OWQ1MGJhZGVmNjYyM2UxNTMyYmM5NWQxNzZhM2NiYzE3ODFjIiwidGFnIjoidjIuNC4wIiwidmVyc2lvbkNvZGUiOjYsInZlcnNpb25OYW1lIjoiMi40In0sImxpYnJhcnkiOnsiZmlsZSI6ImxpYnJhcnktdjQuemlwIiwiYnl0ZXMiOjQ0MDg3MzYxLCJzaGEyNTYiOiI0MTQ2OTJiMjljM2FmY2QwNWZiMzhlZGI1MzI0OWEyYTM3OTgwNmQzNmUyOGYxNTA2YWQ5MmRjNGYzYWFmNGExIiwidGFnIjoidjIuNC4wIiwidmVyc2lvbiI6NCwiY291bnQiOjgxMiwibWluQXBwIjo1fSwibm90ZXMiOiLmgKrmlofkuablpKfkuablupMgMi4077ya6L2v5Lu25ZKM5Lmm5bqT5LiL6L295pSv5oyB6ZWc5YOP5rWL6YCf44CB6Ieq5Yqo5o2i57q/44CB5pat54K557ut5Lyg44CC5YaF572u5qCH5YeG5Lmm5bqTIHY077yM5YWxIDgxMiDnr4fjgILml6fniYjoi6XkuIvovb3lpLHotKXvvIzor7fku47lj5HooYzpobXojrflj5YgMi40IEFQSyDopobnm5blronoo4XvvIzkuI3opoHljbjovb3jgIIifQ==",
-  "signature": "lZEz0JY8VkGGb9AsBFIEWm3EGomjzulmp2B8heFy5HuIFRuOKzsygzAaHlqaNyRiDRza7JGsZEKt+UnDZJV+b4FWNWADQKvt7xgnKzWIm543PTfXOiZeCBiyv5sqZpFyh7bqFRogl1FVzud9UqaD7TsVA9ULpU+D03vAGGt5qYaR33AfQbOrUCKw8BtDXqQfUrL+IF6T26GSpvo2Pz2lzUDb0VtSZ2i4gnwxRcLfxGECtBpy+Cx2LX76vDykNR0k6gm7II/pyidIiFykK0gI0+HlPGAjLP9jHRpmqTa0aM7V8nD154GnzpF0u/Z/6h9YEGTBJKDcaaZ9SxP0Nkzxl+MlXF7pqRKYusM4wb0SybHqnQ6LwShPVKJCemHfNuUKshCAUQ9i/+vy11wBYHl9TRtr2b/2jc0Vghur9gOmx+JV5j6uDwxyXjo/1kY16z04hMUbIEN8Qj57R5qu+TfAg4jybbyvuTt57EbFKYcYstiO4txYe5X7GxAAS/O8Vavx"
+  "notes": "标准书库 v4.1：新增番茄企鹅《重生之变成坏女人和姐姐抢男人》共 51 节，补齐第 40、43 章及后日谈。现有 813 篇、18,414 节。已安装 2.4 的读者只需更新书库。（旧版阅读器显示的 v5 为内部更新序号。）",
+  "data": "eyJzY2hlbWEiOjIsInJldmlzaW9uIjo2LCJjaGFubmVsIjoidW1hc2hlbGYtcHVibGljIiwiYXBwIjp7ImZpbGUiOiJVbWFTaGVsZi0yLjQuYXBrIiwiYnl0ZXMiOjQ0NTM3NjU5LCJzaGEyNTYiOiI0OWYwMDVkOTY4NDU1MzNjZjkzZTYzN2VhOTU3OWQ1MGJhZGVmNjYyM2UxNTMyYmM5NWQxNzZhM2NiYzE3ODFjIiwidGFnIjoidjIuNC4wIiwidmVyc2lvbkNvZGUiOjYsInZlcnNpb25OYW1lIjoiMi40In0sImxpYnJhcnkiOnsiZmlsZSI6ImxpYnJhcnktdjQuMS56aXAiLCJieXRlcyI6NDQzNjk4OTYsInNoYTI1NiI6IjQxMzQxZDBjMjFkYzJjNjU2M2FjMjM5YzI5ZjU2ZDcyYzM5MDUzZjMxMTQzOGE4Y2RlZDA1ZmY3NjQ4MWY3OTAiLCJ0YWciOiJ2NC4xIiwidmVyc2lvbiI6NSwiY291bnQiOjgxMywibWluQXBwIjo1LCJ2ZXJzaW9uTmFtZSI6IjQuMSJ9LCJub3RlcyI6Iuagh+WHhuS5puW6kyB2NC4x77ya5paw5aKe55Wq6IyE5LyB6bmF44CK6YeN55Sf5LmL5Y+Y5oiQ5Z2P5aWz5Lq65ZKM5aeQ5aeQ5oqi55S35Lq644CL5YWxIDUxIOiKgu+8jOihpem9kOesrCA0MOOAgTQzIOeroOWPiuWQjuaXpeiwiOOAgueOsOaciSA4MTMg56+H44CBMTgsNDE0IOiKguOAguW3suWuieijhSAyLjQg55qE6K+76ICF5Y+q6ZyA5pu05paw5Lmm5bqT44CC77yI5pen54mI6ZiF6K+75Zmo5pi+56S655qEIHY1IOS4uuWGhemDqOabtOaWsOW6j+WPt+OAgu+8iSJ9",
+  "signature": "AqqoGAve5N0EbjyrM36P+XQ5iw3bB23YEbCE31Th3ASy8AIio3ynFGW1iwGmFGBshhUE6g2bxps3icAn4EEHrvlld0+YzYa2Cv6JLwNFqZZEmcnllkFW/PiRvrHAUK7DvQvENbMtXoEhyIXFuSCUAr7tSBX1wiurCgsDLEmJv7gKo+1toV/oxP8lyAFM1vqGnifw1+rJeKOeeWV5wwzhDBrl8+9kawM+2Bu3YtmCR9dSirRo4GJ2QsKc5c/d+Gv1qH7KMPMDWf3pfGCoAxnxcWjpdZ0lZYzu4CGmpSrdRxUEOhK1ji6nvKezt3xbCg+8CotMnivFLZCliNB1oodpq1ogiSYuow0EfALw0TkpZ0baF0fklAFt/dXesgZn2u+mbAi3LR/y9RP99PXh+mfkqn8tnF1P3jP6gl7yOThSat1FEBzAF2BnOG07KMnynCq3ABEsAk77JgiC7gWjQdw9uhKl8QuJJeFsNmFZsPiHcql4m0Cp4wyw9esTgQ5YsM5t"
 }
